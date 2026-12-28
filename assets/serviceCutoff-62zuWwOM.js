@@ -1,0 +1,1 @@
+var e=Date.UTC(2026,11,24,21,0,0);export{e as t};
